@@ -5,6 +5,7 @@
     "command": "~/.claude/file-suggestion.sh"
   },
   "cleanupPeriodDays": 30,
+  "idleCompaction": false,
   "env": {
     "CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1",
     "DISABLE_AUTOUPDATER": "1",
