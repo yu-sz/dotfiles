@@ -18,7 +18,7 @@
     duckdb
     gh
     ghq
-    gitWithPatchedBrotli # brotli CVE-2026-111497 対応の暫定差し替え（nix/overlays/git.nix）
+    git
     google-cloud-sdk
     hadolint
     harlequin
