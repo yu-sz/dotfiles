@@ -9,18 +9,18 @@ let
   sources = {
     aarch64-darwin = {
       platform = "macos-arm64";
-      hash = "sha256-jrR25W9oCpNHzik0Z2jYQXT2MaN+Axd1ni4qVlgwyl0=";
+      hash = "sha256-nz/W35s/b1TugQkUaPP72fVEofd8d6KVP4UMEX0j04I=";
     };
     x86_64-linux = {
       platform = "linux-x64-musl";
-      hash = "sha256-2g2azl1bMyHjkfFfv4tT/NZbkCTmc+pRxVFRieWBBBY=";
+      hash = "sha256-DKNT6NjBTPlysFyLtCVogwLYIBVElrCz9TwKaaWvgfk=";
     };
   };
   source = sources.${stdenvNoCC.hostPlatform.system};
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "mise";
-  version = "2026.10.17";
+  version = "2026.12.1";
 
   src = fetchurl {
     url = "https://github.com/jdx/mise/releases/download/v${finalAttrs.version}/mise-v${finalAttrs.version}-${source.platform}.tar.xz";
