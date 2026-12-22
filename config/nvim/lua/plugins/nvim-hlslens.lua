@@ -6,7 +6,7 @@ return {
     "rapan931/lasterisk.nvim",
   },
   config = function()
-    require("scrollbar.handlers.search").setup({
+    require("hlslens").setup({
       override_lens = function(render, posList, nearest, idx)
         local text, chunks
         ---@diagnostic disable-next-line: deprecated

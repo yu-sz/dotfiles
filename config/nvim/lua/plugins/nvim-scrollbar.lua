@@ -1,6 +1,7 @@
 -- scrollbar
 return {
   "petertriho/nvim-scrollbar",
+  enabled = false,
   event = {
     "BufWinEnter",
     "CmdwinLeave",
