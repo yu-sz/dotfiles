@@ -11,7 +11,9 @@ CURRENT_USAGE=$(echo "$input" | jq -r '
    ($u.cache_creation_input_tokens // 0) + ($u.cache_read_input_tokens // 0))
 ')
 CTX_SIZE=$(echo "$input" | jq -r '.context_window.context_window_size // 0')
-USED_PERCENT=$(echo "$input" | jq -r '.context_window.used_percentage // 0')
+# used_percentage は自動コンパクトの窓が分母で、右に出す CTX_SIZE と合わないため使わない
+USED_PERCENT=$(jq -n --argjson used "$CURRENT_USAGE" --argjson size "$CTX_SIZE" \
+  'if $size > 0 then ($used * 1000 / $size | round) / 10 else 0 end')
 CTX_K=$((CURRENT_USAGE / 1000))
 CTX_MAX_K=$((CTX_SIZE / 1000))
 
