@@ -246,7 +246,8 @@
       "effortLevel": "xhigh"
     },
     "claude-opus-5-6": {
-      "effortLevel": "xhigh"
+      "effortLevel": "xhigh",
+      "autoCompactWindow": 1000000
     }
   },
   "showClearContextOnPlanAccept": true,
